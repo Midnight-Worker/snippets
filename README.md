@@ -1,1 +1,3 @@
 # snippets
+
+body { font-family: system-ui, sans-serif; padding: 20px; }
